@@ -1,1 +1,21 @@
-Our vision is to produce a interactive website dedicated to all things gaming. This will include sections for game reviews, game / E-Sports news, Fan art and a section for the 'game of the week'. The interactiveness of the website will come from on click animations,  
+Our vision is to produce an interactive website dedicated to all things gaming. This will include sections for game reviews, game / E-Sports news, Fanart, and a section for the 'game of the week'. The interactiveness of the website will come from on click animations,  
+
+
+Coursework idea:  Website to sell or promote the user’s product or services
+
+Brainstorming session: At first not many ideas for coming up, however, Desray had a document prepared with his great ideas. By looking into them afterward we used the S.C.R.A.M.P. technique to improve them. We stopped at making a mobile application that would provide information about environmental problems, making it simple for adults to use and fun, interactive for the kids as well. There were ideas of the application containing even simple tasks or reminders that would help people understand how even little things affect our environment and how to prevent it. Being stuck on the mobile application idea we did not go far, most of our focus was on making the app informative rather than interactive. 
+After a while, we started thinking about an interactive website where people can write reviews for movies and different kinds of tv series, like rotten tomatoes for critics. Then we started bouncing off ideas to each other for a different kind of review format. In the end, we decided to do a website that would provide game news and how it would work.
+
+“The Website for Game News”
+The website has a menu selection for each section a user wants to see
+•	Fanart from different video games
+•	Game news or rumors of game releases and actual dates of game releasement
+•	Forum, discussion place, Q&A for new, existing players to talk or ask about games.
+•	E-sports section
+•	People can leave reviews, comments about old or new games
+•	Spotlighted game each week with highest ratings from players
+
+
+
+
+All of our brainstorming session has been saved in Microsoft teams > File section, each of us made a document for our ideas.

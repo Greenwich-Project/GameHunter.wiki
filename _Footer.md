@@ -1,0 +1,1 @@
+Our vision is to produce a interactive website dedicated to all things gaming. This will include sections for game reviews, game / E-Sports news, Fan art and a section for the 'game of the week'. The interactiveness of the website will come from on click animations,  

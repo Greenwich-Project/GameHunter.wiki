@@ -1,6 +1,15 @@
 Our vision is to produce an interactive website dedicated to all things gaming. This will include sections for game reviews, game / E-Sports news, Fanart, and a section for the 'game of the week'. The interactiveness of the website will come from on click animations,  
 
+**EDITING NOTES - To be changed **
+- Motivation - shared intrest in games as a group, knowledge about current games and game news. 
+-  What it may look like - Layout of website, colour pallete.
+- What it would do - work well, be engaging to the wide range of users while being easy to navigate 
 
+Requirements - 
+All elements seen in a website, header, footer, nav bar. 
+Follow rules and principles of web design. 
+
+**Edvinas's Doc **
 Coursework idea:  Website to sell or promote the user’s product or services
 
 Brainstorming session: At first not many ideas for coming up, however, Desray had a document prepared with his great ideas. By looking into them afterward we used the S.C.R.A.M.P. technique to improve them. We stopped at making a mobile application that would provide information about environmental problems, making it simple for adults to use and fun, interactive for the kids as well. There were ideas of the application containing even simple tasks or reminders that would help people understand how even little things affect our environment and how to prevent it. Being stuck on the mobile application idea we did not go far, most of our focus was on making the app informative rather than interactive. 

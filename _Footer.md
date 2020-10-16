@@ -39,7 +39,7 @@ Questions and responses
 Interactive website 
 
 **Who is the target audience?**
-People interested in games, aged 15 - 30.
+People interested in games, aged 12 - 30.
 
 **What do users want to do?**
 Browse information regarding games

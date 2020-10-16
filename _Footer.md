@@ -56,6 +56,10 @@ Have a dropdown menu next to the console selection within it there would be othe
 As well at the end of the websites page, there would be a section for users to leave some sort of feedback having a five-star rating setup. That way the product can be improved with each review.
 Our Interaction mode will be Exploring and Browsing as we want the website to provide information, news about games that is why we want the user to be engaged in exploring the website. The user should be able to navigate through the website easily without any problems, making the website almost like a newspaper but only for gamers.
 
+**New Interactive content for our website**
+We are going to make our website interactive by adding our self-made short clips with some sorts of effects of the mentioned game trailers and game news and etc.
+Making it look like a showreel.
+
 
 
 

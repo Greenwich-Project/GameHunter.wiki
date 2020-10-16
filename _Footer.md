@@ -28,3 +28,30 @@ The website has a menu selection for each section a user wants to see
 
 
 All of our brainstorming session has been saved in Microsoft teams > File section, each of us made a document for our ideas.
+
+
+
+
+
+Questions and responses 
+
+**What is the artefact?**
+Interactive website 
+
+**Who is the target audience?**
+People interested in games, aged 15 - 30.
+
+**What do users want to do?**
+Browse information regarding games
+Leave and read reviews
+Getting informed about new releases, updates, new games, new technologies, tournaments,
+News on famous / well known games 
+
+
+
+
+
+
+
+
+

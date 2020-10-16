@@ -47,6 +47,9 @@ Leave and read reviews
 Getting informed about new releases, updates, new games, new technologies, tournaments,
 News on famous / well known games, streamers
 
+_The proposed artefact will be a interactive website aimed at those who are passionate about games and are interested in the world of technology. The user will be able to view all recent news and headlines from videogames and the entertainment industry, as well as reading game reviews from other users and giving your own opinion in the latest releases._
+
+
 **Conceptual Design**
 The Website should have three sections for different video game console news: PC/Playstation/Xbox
 Have a dropdown menu next to the console selection within it there would be other choices as to what the user wants to see, which is the Fanart section, Forum/Discussion section, Rating page.

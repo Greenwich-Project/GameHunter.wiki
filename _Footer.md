@@ -1,11 +1,11 @@
 Our vision is to produce an interactive website dedicated to all things gaming. This will include sections for game reviews, game / E-Sports news, Fanart, and a section for the 'game of the week'. The interactiveness of the website will come from on click animations,  
 
-**EDITING NOTES - To be changed **
+**EDITING NOTES - To be changed**
 - Motivation - shared intrest in games as a group, knowledge about current games and game news. 
 -  What it may look like - Layout of website, colour pallete.
 - What it would do - work well, be engaging to the wide range of users while being easy to navigate 
 
-Requirements - 
+**Requirements -** 
 All elements seen in a website, header, footer, nav bar. 
 Follow rules and principles of web design. 
 
@@ -33,7 +33,7 @@ All of our brainstorming session has been saved in Microsoft teams > File sectio
 
 
 
-Questions and responses 
+**Questions and responses**
 
 **What is the artefact?**
 Interactive website 
@@ -45,7 +45,7 @@ People interested in games, aged 12 - 30.
 Browse information regarding games
 Leave and read reviews
 Getting informed about new releases, updates, new games, new technologies, tournaments,
-News on famous / well known games 
+News on famous / well known games, streamers
 
 
 

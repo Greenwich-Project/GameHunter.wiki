@@ -1,4 +1,4 @@
-Our vision is to produce an interactive website dedicated to all things gaming. This will include sections for game reviews, game / E-Sports news, Fanart, and a section for the 'game of the week'. The interactiveness of the website will come from on click animations,  
+Our vision is to produce an interactive website dedicated to all things gaming. This will include sections for game reviews, game / E-Sports news, Fanart, and a section for the 'game of the week'. The motivation behind this project comes from our shared interest in games as a group as well as our knowledge on current games. We aim to have a review section for our users to send in feedback, report any issues and to give our site an overal rating. 
 
 **EDITING NOTES - To be changed**
 - Motivation - shared intrest in games as a group, knowledge about current games and game news. 

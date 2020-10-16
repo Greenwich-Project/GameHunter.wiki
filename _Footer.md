@@ -51,7 +51,7 @@ News on famous / well known games, streamers
 The Website should have three sections for different video game console news: PC/Playstation/Xbox
 Have a dropdown menu next to the console selection within it there would be other choices as to what the user wants to see, which is the Fanart section, Forum/Discussion section, Rating page.
 As well at the end of the websites page, there would be a section for users to leave some sort of feedback having a five-star rating setup. That way the product can be improved with each review.
-Our Interaction mode will be Exploring and Browsing as we want the website to provide information, news about games. The user should be able to navigate through the website easily without any problems, making the website almost like a newspaper but only for gamers.
+Our Interaction mode will be Exploring and Browsing as we want the website to provide information, news about games that is why we want the user to be engaged in exploring the website. The user should be able to navigate through the website easily without any problems, making the website almost like a newspaper but only for gamers.
 
 
 

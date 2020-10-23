@@ -1,12 +1,12 @@
-Our vision is to produce an interactive website dedicated to all things gaming. This will include sections for game reviews, game / E-Sports news, Fanart, and a section for the 'game of the week'. The motivation behind this project comes from our shared interest in games as a group as well as our knowledge on current games. We aim to have a review section for our users to send in feedback, report any issues and to give our site an overal rating. 
+Our vision is to produce an interactive website dedicated to all things gaming. This will include sections for game reviews, game / E-Sports news, Fanart, and a section for the 'game of the week'. The motivation behind this project comes from our shared interest in games as a group as well as our knowledge of current games. We aim to have a review section for our users to send in feedback, report any issues, and to give our site an overall rating. 
 
 **EDITING NOTES - To be changed**
-- Motivation - shared intrest in games as a group, knowledge about current games and game news. 
--  What it may look like - Layout of website, colour pallete.
+- Motivation - a shared interest in games as a group, knowledge about current games and game news. 
+-  What it may look like - Layout of website, colour palette.
 - What it would do - work well, be engaging to the wide range of users while being easy to navigate 
 
 **Requirements -** 
-All elements seen in a website, header, footer, nav bar. 
+All elements are seen on a website, header, footer, navbar. 
 Follow rules and principles of web design. 
 
 **Edvinas's Doc **
@@ -45,9 +45,9 @@ People interested in games, aged 12 - 30.
 Browse information regarding games
 Leave and read reviews
 Getting informed about new releases, updates, new games, new technologies, tournaments,
-News on famous / well known games, streamers
+News on famous/well-known games, streamers
 
-_The proposed artefact will be a interactive website aimed at those who are passionate about games and are interested in the world of technology. The user will be able to view all recent news and headlines from videogames and the entertainment industry, as well as reading game reviews from other users and giving your own opinion in the latest releases._
+_The proposed artefact will be an interactive website aimed at those who are passionate about games and are interested in the world of technology. The user will be able to view all recent news and headlines from videogames and the entertainment industry, as well as reading game reviews from other users and giving your own opinion on the latest releases._
 
 
 **Conceptual Design**
@@ -57,8 +57,7 @@ As well at the end of the websites page, there would be a section for users to l
 Our Interaction mode will be Exploring and Browsing as we want the website to provide information, news about games that is why we want the user to be engaged in exploring the website. The user should be able to navigate through the website easily without any problems, making the website almost like a newspaper but only for gamers.
 
 **New Interactive content for our website**
-We are going to make our website interactive by adding our self-made short clips with some sorts of effects of the mentioned game trailers and game news and etc.
-Making it look like a showreel.
+We are going to make our website interactive by adding our self-made short clips of games being played by us. The video should be interactive by letting the user choose which path in the game he can take, how he can create his character by adding short clips together after the user chooses certain choice he watches the video to another point where he needs to choose, this way we introduce the game to the user, afterwards the user can rate the game without the need to pay and play the game.
 
 
 

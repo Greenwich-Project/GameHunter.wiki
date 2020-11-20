@@ -1,10 +1,5 @@
 Our vision is to produce an interactive website dedicated to all things gaming. This will include sections for game reviews, game / E-Sports news, Fanart, and a section for the 'game of the week'. The motivation behind this project comes from our shared interest in games as a group as well as our knowledge of current games. We aim to have a review section for our users to send in feedback, report any issues, and to give our site an overall rating. 
 
-**EDITING NOTES - To be changed**
-- Motivation - a shared interest in games as a group, knowledge about current games, and game news. 
--  What it may look like - Layout of website, colour palette.
-- What it would do - work well, be engaging to the wide range of users while being easy to navigate 
-
 **Requirements -** 
 All elements are seen on a website, header, footer, navbar. 
 Follow rules and principles of web design. 

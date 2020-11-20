@@ -87,7 +87,12 @@ Screenshots of High-Fidelity Prototype:: Edvinas work //
 6)![Rate-now](https://user-images.githubusercontent.com/72607639/99803262-09a2fb00-2b31-11eb-838c-900f027f969f.png)
 
 
-//Desrays Work
+//Desrays Work//
+
+1)![proto1](https://user-images.githubusercontent.com/72607639/99804054-51765200-2b32-11eb-8685-c62bf51c6415.png)
+
+2)![proto2](https://user-images.githubusercontent.com/72607639/99804050-4f13f800-2b32-11eb-9b84-b4c3d8371f96.png)
+
 
 
 

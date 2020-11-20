@@ -69,17 +69,23 @@ As for video mechanic, we might have 3 different videos for each console section
 
 Screenshots of High-Fidelity Prototype:: Edvinas work
 1)
-![Main-Page](file:///C:/Users/Borisas/Desktop/High-Fidelity%20prototype/Main-page.png)
+![Main-Page]
+(file:///C:/Users/Borisas/Desktop/High-Fidelity%20prototype/Main-page.png)
 2)
-![About_Us](file:///C:/Users/Borisas/Desktop/High-Fidelity%20prototype/About-us.png)
+![About_Us]
+(file:///C:/Users/Borisas/Desktop/High-Fidelity%20prototype/About-us.png)
 3)
-![Choices](file:///C:/Users/Borisas/Desktop/High-Fidelity%20prototype/Choices.png)
+![Choices]
+(file:///C:/Users/Borisas/Desktop/High-Fidelity%20prototype/Choices.png)
 4)
-![Footer](file:///C:/Users/Borisas/Desktop/High-Fidelity%20prototype/Footer.png)
+![Footer]
+(file:///C:/Users/Borisas/Desktop/High-Fidelity%20prototype/Footer.png)
 5)
-![News](file:///C:/Users/Borisas/Desktop/High-Fidelity%20prototype/News.png)
+![News]
+(file:///C:/Users/Borisas/Desktop/High-Fidelity%20prototype/News.png)
 6)
-![Rate_now](file:///C:/Users/Borisas/Desktop/High-Fidelity%20prototype/Rate-now.png)
+![Rate_now]
+(file:///C:/Users/Borisas/Desktop/High-Fidelity%20prototype/Rate-now.png)
 
 //Desrays Work
 

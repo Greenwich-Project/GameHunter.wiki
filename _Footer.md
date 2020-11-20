@@ -67,8 +67,21 @@ Developers/Engineers need to make sure that every button is clickable and that w
 As for video mechanic, we might have 3 different videos for each console section or it will be one bigger video on the main page depending on the game it will allow the user to make a choice after choosing the user continues to watch the video and so on. 
 
 
+Screenshots of High-Fidelity Prototype:: Edvinas work
+1)
+![Main-Page](file:///C:/Users/Borisas/Desktop/High-Fidelity%20prototype/Main-page.png)
+2)
+![About_Us](file:///C:/Users/Borisas/Desktop/High-Fidelity%20prototype/About-us.png)
+3)
+![Choices](file:///C:/Users/Borisas/Desktop/High-Fidelity%20prototype/Choices.png)
+4)
+![Footer](file:///C:/Users/Borisas/Desktop/High-Fidelity%20prototype/Footer.png)
+5)
+![News](file:///C:/Users/Borisas/Desktop/High-Fidelity%20prototype/News.png)
+6)
+![Rate_now](file:///C:/Users/Borisas/Desktop/High-Fidelity%20prototype/Rate-now.png)
 
-
+//Desrays Work
 
 
 

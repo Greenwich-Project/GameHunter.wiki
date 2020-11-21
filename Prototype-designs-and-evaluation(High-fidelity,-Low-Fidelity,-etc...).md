@@ -23,7 +23,9 @@ o	Apart, there are going to be two little sections at the bottom sections: “Po
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 **Low-Fidelity Prototypes**
+------------------------------------
 //Edvinas Work//
+------------------------------------
 ![Screenshot 2020-11-21 194040](https://user-images.githubusercontent.com/72607639/99886081-9c2ac380-2c31-11eb-9000-ed4b28e05015.png)
 
 ------------------------------------
@@ -52,14 +54,16 @@ o	Apart, there are going to be two little sections at the bottom sections: “Po
 
 8)
 ![Desray-wireframe(8)](https://user-images.githubusercontent.com/72607639/99886243-cd57c380-2c32-11eb-8e5c-25c0d464000b.png)
-
+------------------------------------
 //Christina work//
-
+------------------------------------
 ![Christina work](https://user-images.githubusercontent.com/72607639/99886255-f5dfbd80-2c32-11eb-89e7-b4cf482b0f23.png)
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
-**Screenshots of High-Fidelity Prototype**:: Edvinas work //
-
+**Screenshots of High-Fidelity Prototype**::  
+------------------------------------
+// Edvinas work //
+------------------------------------
 1)![Main-page](https://user-images.githubusercontent.com/72607639/99803180-e8daa580-2b30-11eb-98fa-7b72110a3181.png)
 
 
@@ -77,15 +81,16 @@ o	Apart, there are going to be two little sections at the bottom sections: “Po
 
 6)![Rate-now](https://user-images.githubusercontent.com/72607639/99803262-09a2fb00-2b31-11eb-838c-900f027f969f.png)
 
-
+------------------------------------
 //Desrays Work//
-
+------------------------------------
 1)![proto1](https://user-images.githubusercontent.com/72607639/99804054-51765200-2b32-11eb-8685-c62bf51c6415.png)
 
 2)![proto2](https://user-images.githubusercontent.com/72607639/99804050-4f13f800-2b32-11eb-9b84-b4c3d8371f96.png)
-
+------------------------------------
 //Siljes Work//
-Logo**
+------------------------------------
+**Logo**
 1) ![Logo_Design_Idea_1](https://user-images.githubusercontent.com/72607639/99884473-659b7b80-2c26-11eb-8f87-b5e73cc308a9.png)
 
 2)![Logo_Design_3_Gold_Alternate_Silver_Hunter](https://user-images.githubusercontent.com/72607639/99884475-66cca880-2c26-11eb-826d-7f98e0c1259c.png)

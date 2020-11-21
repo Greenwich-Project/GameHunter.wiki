@@ -1,17 +1,18 @@
 ***“Games Hunter Interactive Website (Coursework) “***
  89 Minutes
 
-Date, time**:	02/10/2020, 12:23 pm
-Location**:	Virtual
+**Date, time**:	02/10/2020, 12:23 pm
+**Location**:	Virtual
 	
-Participants**:	Desray
-Christina
-Silje
-Edvinas
+**Participants**:	
+Desray/
+Christina/
+Silje/
+Edvinas/
 
 
 
-Meeting Items
+**Meeting Items**
 Item	Topic
 1.
 Item 1: The beginning of our Project
@@ -23,20 +24,21 @@ Item 3: Finalizing what is our main idea for this coursework
 Introducing each other for the first time in the breakout group/getting along
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-“Games Hunter Interactive Website (Coursework) “
+***“Games Hunter Interactive Website (Coursework) “***
  76 Minutes
 
-Date, time:	09/10/2020, 12:38 pm
-Location:	Virtual
+**Date, time**:	09/10/2020, 12:38 pm
+**Location**:	Virtual
 	
-Participants:	Desray
-Christina
-Silje
-Edvinas
+**Participants**:	
+Desray/
+Christina/
+Silje/
+Edvinas/
 
 
 
-Meeting Items
+**Meeting Items**
 Item	Topic
 1.
 Item 1: Project Management techniques
@@ -48,20 +50,20 @@ Item 3: More ideas about our website such as name, adding what it should contain
 
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-“Games Hunter Interactive Website (Coursework) “
+***“Games Hunter Interactive Website (Coursework) “***
  102 Minutes
 
-Date, time:	16/10/2020, 12:11 pm
-Location:	Virtual
+**Date, time**:	16/10/2020, 12:11 pm
+**Location**:	Virtual
 	
-Participants:	
-Desray
-Christina
-Edvinas
+**Participants**:	
+Desray/
+Christina/
+Edvinas/
 
 
 
-Meeting Items
+**Meeting Items**
 Item	Topic
 1.
 Item 1: Conceptual Model for the Website

@@ -117,9 +117,9 @@ Item	Topic
 
 1.Item 1: Planning out how interaction idea will be set up, a video will be shown and the user will be allowed to choose different paths, he can be allowed to go back and choose differently if he wished to do so...
 
-2.Item 2: Beginning of Prototyping stage I, we decided that everyone will make wireframes, that we can choose different concepts from each other and build into one big wireframe that all of us would be satisfied. 
+2.Item 2: Beginning of Prototyping stage I, we decided that everyone will make wireframes, that we can choose different concepts from each other and build into one big wireframe that all of us would be satisfied with. 
 
-3.Item 3: Exploring new tools such as Marvel, Adobe XD
+3.Item 3: Exploring new tools such as Marvel, Adobe XD, writing down mechanics for our project.
 
 4.Setting up tasks for ourselves, updating GitHub wiki and Trello, that way we can be organized and top of everything
 

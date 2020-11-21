@@ -8,6 +8,17 @@ Developers/Engineers need to make sure that every button is clickable and that w
 
 As for video mechanics, we might have 3 different videos for each console section or it will be one bigger video on the main page depending on the game it will allow the user to make a choice after choosing the user continues to watch the video and so on. 
 
+/Christina/
+
+o	At the top of the website, the titles of the most popular/upvoted news are going to appear, which is going to allow users to have quick access to the topics they are more interested in.
+
+o	At the bottom of the website title, various sections with the different game devices will be shown. This will help for those who search for games from a specific device.
+
+o	Further on, there is going to be photo sections about the different publications with a small description of the topic. Users will be able to access the publication by clicking on it, to read the full report.
+
+o	Apart, there are going to be two little sections at the bottom sections: “Popular” and “Recent”. These two sections will show the most popular news and recent ones.
+
+
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 

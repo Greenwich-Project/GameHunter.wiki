@@ -1,1 +1,16 @@
-Our vision is to produce an interactive website dedicated to all things gaming. This will include sections for game reviews, game / E-Sports news, Fanart, and a section for the 'game of the week'. The motivation behind this project comes from our shared interest in games as a group as well as our knowledge of current games. We aim to have a review section for our users to send in feedback, report any issues, and to give our site an overall rating.
+![10775325](https://user-images.githubusercontent.com/72607639/99886477-b5813f00-2c34-11eb-9331-13f9e8fc62ea.jpg)
+
+
+Welcome To the one and only Game Hunter GitHub Wiki, here you can see how we documented our group project work throughout the weeks! 
+-------------------------------------------------------------------------------------------------------------------------------------
+On the right side of this page you can find pages that can guide you to each of the sections which are:
+
+* Artefact concept and vision
+* Artefact Requirements
+* Project plan
+* Prototype designs and evaluation
+* Teamworking and Minutes
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Hope this will help understand how our project is going to be set in Term 2!
+ 

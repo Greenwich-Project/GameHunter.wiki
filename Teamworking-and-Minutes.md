@@ -70,7 +70,7 @@ Item 2: Interaction idea for our website as only having a website is not enough
 3.
 Item 3: Trello task management setup
 4.
-Silje has mentioned he’s sick/ Started uploading wireframes on Trello
+Silje has mentioned she’s sick/ Started uploading wireframes on Trello
 
 
 

@@ -102,6 +102,31 @@ Need to discuss colour schemes for the logo and the website itself
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
+***“Games Hunter Interactive Website (Coursework)“***
+ 83 Minutes
+
+**Date, time**:	30/10/2020, 12:37 pm
+**Location**:	Virtual
+	
+**Participants**:
+Desray/
+Silje/
+Christina/
+Edvinas/
+
+
+
+**Meeting Items**
+Item	Topic
+1.
+Item 1: Planning out how interaction idea will be setup, a video will be shown and user will be allowed to choose different paths, he can be allowed to go back and choose differently if he wished to do so..
+2.
+Item 2: Beginning of Prototyping stage I, we decided that everyone will make wireframes, that we can choose different concepts from each other and build in to one big wireframe that all of us would be satisfied. 
+3.
+Item 3: Exploring new tools such as Marvel, Adobe XD
+4.
+Setting up tasks for ourselves, updating GitHub wiki and Trello, that way we can be organized and top of everything
+
 
 
 

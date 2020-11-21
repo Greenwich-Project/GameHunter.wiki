@@ -1,10 +1,10 @@
-“Games Hunter Interactive Website (Coursework) “
+“Games Hunter Interactive Website (Coursework) “*
  89 Minutes
 
-Date, time:	02/10/2020, 12:23 pm
-Location:	Virtual
+Date, time*:	02/10/2020, 12:23 pm
+Location*:	Virtual
 	
-Participants:	Desray
+Participants*:	Desray
 Christina
 Silje
 Edvinas

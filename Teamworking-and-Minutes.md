@@ -14,14 +14,13 @@ Edvinas/
 
 **Meeting Items**
 Item	Topic
-1.
-Item 1: The beginning of our Project
-2.
-Item 2: Brainstorming techniques/ideas on what our project is going to be about
-3.
-Item 3: Finalizing what is our main idea for this coursework
-4.
-Introducing each other for the first time in the breakout group/getting along
+1.Item 1: The beginning of our Project
+
+2.Item 2: Brainstorming techniques/ideas on what our project is going to be about
+
+3.Item 3: Finalizing what is our main idea for this coursework
+
+4.Introducing each other for the first time in the breakout group/getting along
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ***“Games Hunter Interactive Website (Coursework) “***
@@ -40,13 +39,12 @@ Edvinas/
 
 **Meeting Items**
 Item	Topic
-1.
-Item 1: Project Management techniques
-2.
-Item 2: Setting up GitHub Wiki, Trello
-3.
-Item 3: More ideas about our website such as name, adding what it should contain as content
-4.
+1.Item 1: Project Management techniques
+
+2.Item 2: Setting up GitHub Wiki, Trello
+
+3.Item 3: More ideas about our website such as name, adding what it should contain as content
+
 
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -65,14 +63,13 @@ Edvinas/
 
 **Meeting Items**
 Item	Topic
-1.
-Item 1: Conceptual Model for the Website
-2.
-Item 2: Interaction idea for our website as only having a website is not enough
-3.
-Item 3: Trello task management setup
-4.
-Silje has mentioned she’s sick/ Started uploading wireframes on Trello
+1.Item 1: Conceptual Model for the Website
+
+2.Item 2: Interaction idea for our website as only having a website is not enough
+
+3.Item 3: Trello task management setup
+
+4.Silje has mentioned she’s sick/ Started uploading wireframes on Trello
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ***“Games Hunter Interactive Website (Coursework)“***
@@ -91,14 +88,13 @@ Edvinas/
 
 **Meeting Items**
 Item	Topic
-1.
-Item 1: Functional and Non-Functional requirements
-2.
-Item 2: MoSCoW technique to fill up the list of different requirements for the digital artefact
-3.
-Item 3: Website Logo from Silje
-4.
-Need to discuss colour schemes for the logo and the website itself
+1.Item 1: Functional and Non-Functional requirements
+
+2.Item 2: MoSCoW technique to fill up the list of different requirements for the digital artefact
+
+3.Item 3: Website Logo from Silje
+
+4.Need to discuss colour schemes for the logo and the website itself
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -118,14 +114,14 @@ Edvinas/
 
 **Meeting Items**
 Item	Topic
-1.
-Item 1: Planning out how interaction idea will be setup, a video will be shown and user will be allowed to choose different paths, he can be allowed to go back and choose differently if he wished to do so..
-2.
-Item 2: Beginning of Prototyping stage I, we decided that everyone will make wireframes, that we can choose different concepts from each other and build in to one big wireframe that all of us would be satisfied. 
-3.
-Item 3: Exploring new tools such as Marvel, Adobe XD
-4.
-Setting up tasks for ourselves, updating GitHub wiki and Trello, that way we can be organized and top of everything
+
+1.Item 1: Planning out how interaction idea will be set up, a video will be shown and the user will be allowed to choose different paths, he can be allowed to go back and choose differently if he wished to do so...
+
+2.Item 2: Beginning of Prototyping stage I, we decided that everyone will make wireframes, that we can choose different concepts from each other and build into one big wireframe that all of us would be satisfied. 
+
+3.Item 3: Exploring new tools such as Marvel, Adobe XD
+
+4.Setting up tasks for ourselves, updating GitHub wiki and Trello, that way we can be organized and top of everything
 
 
 

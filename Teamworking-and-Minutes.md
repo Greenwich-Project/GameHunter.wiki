@@ -74,5 +74,35 @@ Item 3: Trello task management setup
 4.
 Silje has mentioned she’s sick/ Started uploading wireframes on Trello
 
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+***“Games Hunter Interactive Website (Coursework)“***
+ 105 Minutes
+
+**Date, time**:	23/10/2020, 12:15 pm
+**Location**:	Virtual
+	
+**Participants**:
+Desray/
+Silje/
+Christina/
+Edvinas/
+
+
+
+**Meeting Items**
+Item	Topic
+1.
+Item 1: Functional and Non-Functional requirements
+2.
+Item 2: MoSCoW technique to fill up the list of different requirements for the digital artefact
+3.
+Item 3: Website Logo from Silje
+4.
+Need to discuss colour schemes for the logo and the website itself
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+
 
 

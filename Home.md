@@ -12,5 +12,5 @@ On the right side of this page you can find pages that can guide you to each of 
 * Teamworking and Minutes
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
 
-Hope this will help understand how our project is going to be set in Term 2!
+Hope this will help understand how our project/Digital Artefact is going to be set in Term 2!
  

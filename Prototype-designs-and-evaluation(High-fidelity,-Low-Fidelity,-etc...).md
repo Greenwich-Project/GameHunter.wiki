@@ -22,10 +22,34 @@ o	Apart, there are going to be two little sections at the bottom sections: “Po
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
-Low-Fidelity Prototypes**
+**Low-Fidelity Prototypes**
+//Edvinas Work//
+![Screenshot 2020-11-21 194040](https://user-images.githubusercontent.com/72607639/99886081-9c2ac380-2c31-11eb-9000-ed4b28e05015.png)
 
 
-Screenshots of High-Fidelity Prototype**:: Edvinas work //
+//Desray Work//
+1)![Desray-wireframe(1)](https://user-images.githubusercontent.com/72607639/99886235-caf56980-2c32-11eb-8599-c98bc9aeb8c0.png)
+
+2)![Desray-wireframe(2)](https://user-images.githubusercontent.com/72607639/99886236-cb8e0000-2c32-11eb-9162-e6f31d2c5320.png)
+
+3)![Desray-wireframe(3)](https://user-images.githubusercontent.com/72607639/99886237-cc269680-2c32-11eb-9bd9-05875c2ff536.png)
+
+4)![Desray-wireframe(4)](https://user-images.githubusercontent.com/72607639/99886238-cc269680-2c32-11eb-9dd2-fd2f6952d5f6.png)
+
+5)![Desray-wireframe(5)](https://user-images.githubusercontent.com/72607639/99886239-ccbf2d00-2c32-11eb-830d-42c346728728.png)
+
+6)![Desray-wireframe(6)](https://user-images.githubusercontent.com/72607639/99886240-ccbf2d00-2c32-11eb-8eb1-8dd07fd9e3b3.png)
+
+7)![Desray-wireframe(7)](https://user-images.githubusercontent.com/72607639/99886241-ccbf2d00-2c32-11eb-979b-5ae2ee542b11.png)
+
+8)![Desray-wireframe(8)](https://user-images.githubusercontent.com/72607639/99886243-cd57c380-2c32-11eb-8e5c-25c0d464000b.png)
+
+//Christina work//
+
+![Christina work](https://user-images.githubusercontent.com/72607639/99886255-f5dfbd80-2c32-11eb-89e7-b4cf482b0f23.png
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+**Screenshots of High-Fidelity Prototype**:: Edvinas work //
 
 1)![Main-page](https://user-images.githubusercontent.com/72607639/99803180-e8daa580-2b30-11eb-98fa-7b72110a3181.png)
 

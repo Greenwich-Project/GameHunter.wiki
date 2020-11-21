@@ -26,7 +26,7 @@ o	Apart, there are going to be two little sections at the bottom sections: “Po
 //Edvinas Work//
 ![Screenshot 2020-11-21 194040](https://user-images.githubusercontent.com/72607639/99886081-9c2ac380-2c31-11eb-9000-ed4b28e05015.png)
 
-
+------------------------------------
 //Desray Work//
 1)
 ![Desray-wireframe(1)](https://user-images.githubusercontent.com/72607639/99886235-caf56980-2c32-11eb-8599-c98bc9aeb8c0.png)
@@ -54,7 +54,7 @@ o	Apart, there are going to be two little sections at the bottom sections: “Po
 
 //Christina work//
 
-![Christina work](https://user-images.githubusercontent.com/72607639/99886255-f5dfbd80-2c32-11eb-89e7-b4cf482b0f23.png
+![Christina work](https://user-images.githubusercontent.com/72607639/99886255-f5dfbd80-2c32-11eb-89e7-b4cf482b0f23.png)
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 **Screenshots of High-Fidelity Prototype**:: Edvinas work //

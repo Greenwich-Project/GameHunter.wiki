@@ -1,4 +1,20 @@
-Screenshots of High-Fidelity Prototype:: Edvinas work //
+**New Interactive content for our website** /Edvinas/
+
+We are going to make our website interactive by adding our self-made short clips of games being played by us. The video should be interactive by letting the user choose which path in the game he can take, how he can create his character by adding short clips together after the user chooses a certain choice he watches the video to another point where he needs to choose, this way we introduce the game to the user, afterward the user can rate the game without the need to pay and play the game.
+
+**Mechanics for Website** /Edvinas/
+
+Developers/Engineers need to make sure that every button is clickable and that whenever you hover on the button it changes its colour. Dropdown menu function on the button called Menu. A Login mechanic showing password incremented as stars when it's being typed and when the user is creating an account there are certain requirements for the password such as the first letter needs to be Upper case and needs to contain at least one number. User will be able to enter and send a message in a discussion section for that there will be a button and to upload a picture of a fanart, for that there's a function of uploading and showing what size the file can be, and letting the user choose from where he can upload. Has a rated system like a top 5 table of all the games that have been voted. If the user visits the forum or fanart section he will be asked to login as it will not be reachable for guests. After a certain video game news, there can be a five-star rating for users who have already played the game. Will be accessible on a phone, tablet. 
+
+As for video mechanics, we might have 3 different videos for each console section or it will be one bigger video on the main page depending on the game it will allow the user to make a choice after choosing the user continues to watch the video and so on. 
+
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Low-Fidelity Prototypes**
+
+
+Screenshots of High-Fidelity Prototype**:: Edvinas work //
 
 1)![Main-page](https://user-images.githubusercontent.com/72607639/99803180-e8daa580-2b30-11eb-98fa-7b72110a3181.png)
 
@@ -23,3 +39,14 @@ Screenshots of High-Fidelity Prototype:: Edvinas work //
 1)![proto1](https://user-images.githubusercontent.com/72607639/99804054-51765200-2b32-11eb-8685-c62bf51c6415.png)
 
 2)![proto2](https://user-images.githubusercontent.com/72607639/99804050-4f13f800-2b32-11eb-9b84-b4c3d8371f96.png)
+
+//Siljes Work//
+Logo**
+1) ![Logo_Design_Idea_1](https://user-images.githubusercontent.com/72607639/99884473-659b7b80-2c26-11eb-8f87-b5e73cc308a9.png)
+
+2)![Logo_Design_3_Gold_Alternate_Silver_Hunter](https://user-images.githubusercontent.com/72607639/99884475-66cca880-2c26-11eb-826d-7f98e0c1259c.png)
+
+
+
+
+

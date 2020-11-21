@@ -147,7 +147,35 @@ Item	Topic
 
 2.Item 2: As we were introduced to the Heuristic evaluation, we started filling it out individually, polishing our ideas for the website
 
-3.Item 3: Dividing tasks to each of us, trying to upload all of our progress on trello and update everything on GitHub Wiki, so we would have everything ready for the coursework deadline ready!
+3.Item 3: Dividing tasks to each of us, trying to upload all of our progress on Trello and update everything on GitHub Wiki, so we would have everything ready for the coursework deadline ready!
+
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+***“Games Hunter Interactive Website (Coursework)“***
+77  Minutes
+
+**Date, time**:	20/11/2020, 12:43 pm
+**Location**:	Virtual
+	
+**Participants**:
+Desray/
+Silje/
+Christina/
+Edvinas/
+
+
+
+**Meeting Items**
+Item	Topic
+1.Item 1: Fotios introduces us all to the individual report and how it should be done. We start off by doing a SWOT analysis for our project.
+
+2.Item 2: Uploading high-fidelity prototypes on GitHub Wiki and finishing off Heuristic evaluation. Breaking down all the issues prototype related, working them out
+
+3.Item 3: Discussing group teamwork activity, shouting out problems. Polishing GitHub wiki with Fotios feedback.
+
+
+
 
 
 

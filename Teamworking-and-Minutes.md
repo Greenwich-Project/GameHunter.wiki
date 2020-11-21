@@ -124,6 +124,32 @@ Item	Topic
 4.Setting up tasks for ourselves, updating GitHub wiki and Trello, that way we can be organized and top of everything
 
 
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+***“Games Hunter Interactive Website (Coursework)“***
+ 92 Minutes
+
+**Date, time**:	13/11/2020, 12:28 pm
+**Location**:	Virtual
+	
+**Participant**s:
+Desray/
+Silje/
+Christina/
+Edvinas/
+
+
+
+**Meeting Items**
+Item	Topic
+1.Item 1: Due to Skills Week, we had no lecture, even though it did not mean we have a break! Started doing High-fidelity prototypes. 
+
+2.Item 2: As we were introduced to the Heuristic evaluation, we started filling it out individually, polishing our ideas for the website
+
+3.Item 3: Dividing tasks to each of us, trying to upload all of our progress on trello and update everything on GitHub Wiki, so we would have everything ready for the coursework deadline ready!
+
+
 
 
 

@@ -91,7 +91,6 @@ o	Apart, there are going to be two little sections at the bottom sections: “Po
 //Siljes Work//
 ------------------------------------
 **Logo**
-1) 
 ![Logo_Design_Idea_1](https://user-images.githubusercontent.com/72607639/99884473-659b7b80-2c26-11eb-8f87-b5e73cc308a9.png)
 
 2)![Logo_Design_3_Gold_Alternate_Silver_Hunter](https://user-images.githubusercontent.com/72607639/99884475-66cca880-2c26-11eb-826d-7f98e0c1259c.png)

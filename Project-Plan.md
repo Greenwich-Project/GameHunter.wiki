@@ -8,7 +8,9 @@ At first, it was difficult to plan out tasks for each other, as it was difficult
 Tasks that were required for each role to be completed:
 
 *Designer*: 1)Start sketches for project 2)Choose a colour palette for digital artefact 3) Make a high-fidelity prototype
+---
 *Artist*: Do a Logo for the interactive website
+---
 *Developer/Engineer*: 1)Break down all the functions the project will have 2) Write down mechanics for user functions and how will they work 3)Do research involving the website, to find better examples on how the project can look.
-
+---
 \Each task had a time limit to be achieved/

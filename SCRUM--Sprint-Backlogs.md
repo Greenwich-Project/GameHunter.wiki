@@ -1,4 +1,4 @@
-## Second Sprint
+## Second Sprint##
 Sprint number: 2
 Dates: 29/01/2021 – 12/02/2021
 Scrum Master: Edvinas

@@ -1,2 +1,1 @@
-<iframe src="https://drive.google.com/file/d/1GimETF5s0mudd6iiworA4DWBQwMlZkdL/preview" width="640" height="480"></iframe>
-`<iframe src="https://drive.google.com/file/d/1GimETF5s0mudd6iiworA4DWBQwMlZkdL/preview" width="640" height="480"></iframe>`
+[![Everything Is AWESOME](https://img.youtube.com/vi/StTqXEQ2l-Y/0.jpg)](https://drive.google.com/file/d/1GimETF5s0mudd6iiworA4DWBQwMlZkdL/preview)

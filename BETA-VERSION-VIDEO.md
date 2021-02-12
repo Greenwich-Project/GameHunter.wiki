@@ -1,1 +1,1 @@
-[![Everything Is AWESOME](https://img.youtube.com/vi/StTqXEQ2l-Y/0.jpg)](https://drive.google.com/file/d/1GimETF5s0mudd6iiworA4DWBQwMlZkdL/preview)
+[![Everything Is AWESOME](https://images.startups.co.uk/wp-content/uploads/2019/08/03152423/Small-business-website-cost-640x390.jpg)](https://drive.google.com/file/d/1GimETF5s0mudd6iiworA4DWBQwMlZkdL/preview)

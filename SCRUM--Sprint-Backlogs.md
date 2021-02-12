@@ -3,13 +3,14 @@ Sprint number: 2
 Dates: 29/01/2021 – 12/02/2021
 Scrum Master: Edvinas
 Tasks set for the Sprint (Sprint Backlog):
-
-
+-------
+-------
 <Task 1>’The user will be able to choose different sections’.
 The website will have different sections where user can be navigated to from the main website page, the sections are PC games/ Xbox games/ PlayStation games. Information of the games will be added to the artefact containing game news, updates and some pictures with links forwarding to the game’s website.
+-------
 <Task 2>’The user will be able to play and pause the video’.
 Graphics for the video of the gameplay will be done as well with it the mechanic of having video player controls will be implemented as well, video will have sound effects also. The videos will be located in the main front page for user to be able check the gameplay of different video games.
-
+-------
 <Task 3>’The user will be able to navigate through the webpage’.
 Additional design of the website will be done, adding more colour, buttons into the main page.
 

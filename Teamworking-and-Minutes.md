@@ -174,6 +174,7 @@ Item	Topic
 2.Item 2: Uploading high-fidelity prototypes on GitHub Wiki and finishing off Heuristic evaluation. Breaking down all the issues prototype related, working them out
 
 3.Item 3: Discussing group teamwork activity, shouting out problems. Polishing GitHub wiki with Fotios feedback.
+/
 ------------------------------------------------------------
 
 # 2nd Term / Coursework 2

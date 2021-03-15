@@ -1,7 +1,7 @@
-## Sprint number: 2
-### Dates: 29/01/2021 – 12/02/2021
-### Scrum Master: Edvinas
-#### Tasks set for the Sprint (Sprint Backlog):
+# Sprint number: 2
+## Dates: 29/01/2021 – 12/02/2021
+## Scrum Master: Edvinas
+### Tasks set for the Sprint (Sprint Backlog):
 -----------------------------------------------------------------------------------------------------------------------------------------------------
 
 **<Task 1>’** The user will be able to choose different sections’.

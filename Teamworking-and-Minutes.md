@@ -134,7 +134,7 @@ Item	Topic
 **Date, time**:	13/11/2020, 12:28 pm
 **Location**:	Virtual
 	
-**Participant**s:
+**Participants**:
 Desray/
 Silje/
 Christina/
@@ -174,8 +174,9 @@ Item	Topic
 2.Item 2: Uploading high-fidelity prototypes on GitHub Wiki and finishing off Heuristic evaluation. Breaking down all the issues prototype related, working them out
 
 3.Item 3: Discussing group teamwork activity, shouting out problems. Polishing GitHub wiki with Fotios feedback.
-/
-------------------------------------------------------------
+***
+
+----------------------------------------------------------------------------------------------------------------------------------
 
 # 2nd Term / Coursework 2
 
@@ -199,7 +200,7 @@ Item	Topic
 
 2.Item 2: The start of the SCRUM, first Scrum sprint and allocating scrum master, dividing tasks between each other.
 
-3.Item 3: How interactive video will take please, discussing how it can be done and what options we have to choose from.
+3.Item 3: How interactive video will take please, discussing how it can be done and what options we have to choose from. 
 ------------------------------------------------------------------------------------------------------------------
 ***“Games Hunter Interactive Website (Coursework)“***
 83  Minutes
@@ -241,7 +242,6 @@ Cristina/
 Edvinas/
 
 
-
 **Meeting Items**
 Item	Topic
 1. Item 1: Short meeting to update each other on the progress, asking for opinions on different things.
@@ -249,12 +249,168 @@ Item	Topic
 2. Item 2: Discussion about the beta version, how it should be done, who will make the video and what will be shown for it.
 
 ------------------------------------------------------------------------------------------------------------------
+***“Games Hunter Interactive Website (Coursework) “***
+ 78 Minutes
+
+**Date, time**:	05/02/2021, 12:39 pm
+**Location**:	Virtual
+	
+**Participants**:
+Desray/
+Silje/
+Edvinas/
+
+
+**Meeting Items**
+Item	Topic
+1. Item 1: Middle of the second sprint, catching up on the progress made by other team members, making sure everyone is doing their allocated tasks.
+
+2. Item 2: Discussing the website's beta version, just so everyone is sure what needs to be done for it. Writing a script for what will be told in the short demo of it.
+
+3. Item 3: Updated the website with a  footer, added a font, changing colours for each section.
+
+------------------------------------------------------------------------------------------------------------------
+***“Games Hunter Interactive Website (Coursework) “***
+ 36 Minutes
+
+**Date, time**:	11/02/2021, 20:50 pm
+**Location**:	Virtual - Discord
+	
+**Participants**:
+Desray/
+Edvinas/
+
+
+**Meeting Items**
+Item	Topic
+1. Item 1: Meeting for a Beta version, not all team members join into the discussion, final touches so it would be ready to be sent out as a beta version is being done.
+
+2. Item 2: Choosing which games will be researched for the artefact.
+
+------------------------------------------------------------------------------------------------------------------
+
+***“Games Hunter Interactive Website (Coursework) “***
+ 85 Minutes
+
+**Date, time**:	12/02/2021, 12:21 pm
+**Location**:	Virtual
+	
+**Participants**:
+Desray/
+Edvinas/
+Cristina/
+
+
+**Meeting Items**
+Item	Topic
+1. Item 1: Updating everything to the group repository so all team members would be aware and have the same updated project as others.
+
+2. Item 2: Creating the Beta version demo, discussing why we are not happy with the work that has been done up to the beta version.
+
+3. Item 3: The end of the second sprint: filling up all the details of the sprint backlog, discussing the changes that will be crucial/required to make for the website.
+
+4. Item 4: The start of the third sprint, allocating tasks to each member.
+
+------------------------------------------------------------------------------------------------------------------
+
+***“Games Hunter Interactive Website (Coursework) “***
+ 59 Minutes
+
+**Date, time**:	19/02/2021, 12:31 pm
+**Location**:	Virtual
+	
+**Participants**:
+Edvinas/
+
+
+**Meeting Items**
+Item	Topic
+1. Item 1: None of the team members showed up for the lab meeting, sharing the updated website, getting feedback from the beta version and the work that has been done for the third sprint.
+
+------------------------------------------------------------------------------------------------------------------
+***“Games Hunter Interactive Website (Coursework) “***
+ 31 Minutes
+
+**Date, time**:	11/02/2021, 17:13 pm
+**Location**:	Virtual - Discord
+	
+**Participants**:
+Edvinas/
+Desray/
+Silje/
+Cristina/
+
+
+**Meeting Items**
+Item	Topic
+1. Item 1: General meeting just to catch up on everyone and see why the tasks haven’t been going as they should, pointing out issues and fixing them. Making sure every team member has been listened to, to address any personal issues they might have.
+
+------------------------------------------------------------------------------------------------------------------
+
+***“Games Hunter Interactive Website (Coursework) “***
+ 72 Minutes
+
+**Date, time**:	26/02/2021, 12:33 pm
+**Location**:	Virtual
+	
+**Participants**:
+Edvinas/
+Desray/
+Cristina/
+
+
+**Meeting Items**
+Item	Topic
+1. Item 1: The end of the third SCRUM sprint, discussing the work that has been done, what has changed, catching up on the tasks that haven’t been finished on other sprints due to team member personal issues.
+
+2. Item 2: The start of the last sprint, allocating final tasks that will be crucial for the digital product, which is an interactive video. 
+
+3. Item 3: Updating group repository as the deadline is closing in, making sure everything is documented, discussing evaluation/testing options.
+
+------------------------------------------------------------------------------------------------------------------
+
+***“Games Hunter Interactive Website (Coursework) “***
+ 43 Minutes
+
+**Date, time**:	27/02/2021, 18:02 pm
+**Location**:	Virtual - Discord
+	
+**Participants**:
+Edvinas/
+Silje/
+Desray/
+Cristina/
+
+
+
+**Meeting Items**
+Item	Topic
+1. Item 1: Putting a deadline on interactive video production as time is closing in, figuring out which mechanic will be used to achieve the interactivity. Helping each other to achieve the required results.
+
+------------------------------------------------------------------------------------------------------------------
+
+***“Games Hunter Interactive Website (Coursework) “***
+ 82 Minutes
+
+**Date, time**:	12/03/2021, 12:19 pm
+**Location**:	Virtual
+	
+**Participants**:
+Edvinas/
+Silje/
+Desray/
+Cristina/
 
 
 
 
+**Meeting Items**
+Item	Topic
+1. Item 1: Polishing the whole artefact as most of the MoSCoW user requirements have been achieved.
 
+2. Item 2: Working out what needs to be done to finalize the submission, setting up closing kits, finalizing group repository, which is updating GitHub, collecting all of the files from all team members to make sure everything is archived.
 
+3. Item 3: Finishing the final scrum backlog, updating it on GitHub wiki as well, discussing if everyone is happy with the results, what could have been done another way.
 
 
 

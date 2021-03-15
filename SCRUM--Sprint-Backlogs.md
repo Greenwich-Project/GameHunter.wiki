@@ -32,3 +32,53 @@ Before approving or rejecting the Sprint backlog items as noted above, key outpu
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------
 
+
+# Sprint number: 3
+## Dates: 12/02/2021 – 26/02/2021
+## Scrum Master: Desray 
+## Tasks set for the Sprint (Sprint Backlog):
+
+***
+
+**Task 1: The user will be able to write in a discussion section**.
+The website will have a dedicated section where users can write and discuss current games. Users will be required to log in if they want to write on this section. It will be available under the ‘main menu’ dropdown menu. 
+
+
+***
+
+**Task 2: The user will be able to rate games**. 
+There will be a page where users can rate current games. The rating system will be out of five stars and the user can leave a short comment about their experience with the game. 
+
+
+
+***
+
+
+**Sprint Review - Report on what has been done and how**: 
+
+The sprint review was held on the 26th of February and attended by Desray, Edvinas and Christina
+
+Before approving or rejecting the Sprint backlog items as noted above, key outputs and decisions from the review were:
+
+***
+
+**Output / Decision 1**:
+For the rating page, various games will be available to review. Five clickable stars will be available for the rating system.
+
+***
+
+
+**Output / Decision 1**:
+The discussion section will have a text box for the user to write in. If the user is not logged in, a pop up will tell them to make an account before writing in this section. 
+
+***
+
+
+**Conclusion**
+Completing this sprint took longer than the others, due to personal issues with some group members. However, work was still produced despite this. As a designer, I did not have as much input as previous sprints but will have more input for the next sprint.
+Edvinas had updated sections of the website, started, and completed the review section and done code debugging. 
+Christina helped to create the log in section, which she will further polish up before submission date.
+Silje has continued to work on the videos, artwork, and other interactive elements for the website. 
+As a group we will continue to work on our personal tasks, as well as assisting each other with any issues. For me personally, I will try to assist my group more and start to look for sound effects for the next sprint tasks. 
+
+

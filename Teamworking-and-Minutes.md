@@ -174,6 +174,81 @@ Item	Topic
 2.Item 2: Uploading high-fidelity prototypes on GitHub Wiki and finishing off Heuristic evaluation. Breaking down all the issues prototype related, working them out
 
 3.Item 3: Discussing group teamwork activity, shouting out problems. Polishing GitHub wiki with Fotios feedback.
+------------------------------------------------------------
+
+# 2nd Term / Coursework 2
+
+***“Games Hunter Interactive Website (Coursework)“***
+71  Minutes
+
+**Date, time**:	22/01/2021, 12:27 pm
+**Location**:	Virtual
+	
+**Participants**:
+Desray/
+Silje/
+Christina/
+Edvinas/
+
+
+
+**Meeting Items**
+Item	Topic
+1.Item 1: Setting up the whole project, the software that is going to be used for making the digital artefact. Making a decision on who is going to do what.
+
+2.Item 2: The start of the SCRUM, first Scrum sprint and allocating scrum master, dividing tasks between each other.
+
+3.Item 3: How interactive video will take please, discussing how it can be done and what options we have to choose from.
+------------------------------------------------------------------------------------------------------------------
+***“Games Hunter Interactive Website (Coursework)“***
+83  Minutes
+
+**Date, time**:	29/01/2021, 12:34 pm
+**Location**:	Virtual
+	
+**Participants**:
+Desray/
+Silje/
+Christina/
+Edvinas/
+
+
+
+**Meeting Items**
+Item	Topic
+1. Item 1: The end of the first SCRUM sprint, discussing what has changed and why, what other changes should be considered in the near future towards other tasks.
+
+2. Item 2: Second sprint, new scrum master, new tasks for each person, catching up with everyone making sure that all team members know how the artefact should look.
+
+3. Item 3: Updating the GitHub with a new section – SCRUM reports.
+
+4. Item 4: a discussion between team members towards decisions such as colour palette, images, and process.
+
+------------------------------------------------------------------------------------------------------------------
+
+
+***“Games Hunter Interactive Website (Coursework) “***
+ 23 Minutes
+
+**Date, time**:	03/02/2021, 19:40 pm
+**Location**:	Virtual - Discord
+	
+**Participants**:	
+Desray/
+Silje/
+Cristina/
+Edvinas/
+
+
+
+**Meeting Items**
+Item	Topic
+1. Item 1: Short meeting to update each other on the progress, asking for opinions on different things.
+
+2. Item 2: Discussion about the beta version, how it should be done, who will make the video and what will be shown for it.
+
+------------------------------------------------------------------------------------------------------------------
+
 
 
 

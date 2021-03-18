@@ -1,3 +1,38 @@
+# Sprint number: 1
+## Dates: 22/01/2021
+## Scrum Master:  Cristina Aguilar Mbula
+### Tasks set for the Sprint :
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+
+### <Task 1> - The user can navigate and explore through the website with no problems. –
+### Make sure users can scroll and go back and forth through the pages without encountering anything that can stop them from being able to interact with the website. Creating the layouts.
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+
+### <Task 2> - The user does not have to wait for something to unfreeze if it is loading, he is presented with an animation while he waits. –
+### Instead of seeing the website freezing completely, a loading animation can pop-up indicating that something is trying to be loaded, so the user knows what is going on and if the website is responding or not.
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+
+### <Task 3> - The website will have a proper UI design element making sure the user is greeted with not a confusing webpage. – 
+### To make sure that the website looks neat and understandable at the time of searching for something through the website, so the user does not find difficulty navigating.
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Sprint Review - Report on what has been done and how: 
+The sprint review was held on 22/01/2021 to 29/01/2021 and attended by Edvinas, Desray, Silje and Christina.
+Before approving or rejecting the Sprint backlog items as noted above, key outputs and decisions from the review were:
+
+**First output:**
+There was a discussion on the way the website could be done. The first page of the website which was the Home page was done, adding the main tittles and the spaces to write the description of every game that would appear in those sections.
+**Second output:**
+The artist in this second task made a loading icon to let users know when the page is loading, with an animation indicating it. This was done with PlayStation icons.
+**Third output:**
+After making the main page of the website and having a sight of how it would look like, the artist and developers added a better design with the logo of the website, the buttons, the background image, the different sections with its text and image, etc…Making the website more attractive, interactive, neat and easy to navigate.
+
+***CONCLUSION***
+For this sprint the team members looked to start the main page to have a first sight of it and an idea of how it could look like, so designers also can start to make the first moves with the design and animations that can be added to it to make it seem attractive to the user’s eye when interacting. 
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+
 # Sprint number: 2
 ## Dates: 29/01/2021 – 12/02/2021
 ## Scrum Master: Edvinas
@@ -49,10 +84,7 @@ The website will have a dedicated section where users can write and discuss curr
 **Task 2: The user will be able to rate games**. 
 There will be a page where users can rate current games. The rating system will be out of five stars and the user can leave a short comment about their experience with the game. 
 
-
-
 ***
-
 
 **Sprint Review - Report on what has been done and how**: 
 

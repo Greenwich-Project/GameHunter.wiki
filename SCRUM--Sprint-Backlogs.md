@@ -23,8 +23,10 @@ Before approving or rejecting the Sprint backlog items as noted above, key outpu
 
 **First output:**
 There was a discussion on the way the website could be done. The first page of the website which was the Home page was done, adding the main tittles and the spaces to write the description of every game that would appear in those sections.
+
 **Second output:**
 The artist in this second task made a loading icon to let users know when the page is loading, with an animation indicating it. This was done with PlayStation icons.
+
 **Third output:**
 After making the main page of the website and having a sight of how it would look like, the artist and developers added a better design with the logo of the website, the buttons, the background image, the different sections with its text and image, etc…Making the website more attractive, interactive, neat and easy to navigate.
 

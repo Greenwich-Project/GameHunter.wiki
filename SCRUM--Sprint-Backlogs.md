@@ -116,3 +116,50 @@ Silje has continued to work on the videos, artwork, and other interactive elemen
 As a group we will continue to work on our personal tasks, as well as assisting each other with any issues. For me personally, I will try to assist my group more and start to look for sound effects for the next sprint tasks. 
 
 
+***
+
+# Sprint number: 4
+## Dates: 26/02/2021 - 12/03/2021
+## Scrum Master: Silje Lind Strand
+### Tasks set for the Sprint (Sprint Backlog):
+
+**Task 1: The user will be able to click on an image and see a video of the gameplay appropriate for the image.**
+
+**Task 2: The website will receive the last polish of design before the submission.**
+
+**Task 3: Sound effects will play if you click on an image for the gameplay videos.**
+
+**Task 4: Loading GIF will play when something is loading.**
+
+
+***
+
+***Sprint Review - Report on what has been done and how:*** 
+***The sprint review was held on 12/03/2021 and attended by Cristina G Aguilar Mbula, Desray A Spencer, Edvinas Katinas, Silje Lind Strand.***
+
+
+***
+
+**Output / Decision 1:**
+Two images portraying the different roles of the Among Us game are clickable and lead to video tutorials on how to play them efficiently. The video pops out in front of the website for a clear viewing experience.
+
+**Output / Decision 2:**
+Buttons, videos and detailing has been added and adjusted to make the website look appealing to the eye as well as being clear in terms of useability. 
+
+**Output / Decision 3:**
+Appropriate sound effects were added to the buttons which lead to the Among Us videos. Each button has a different sound which fits the character and their role. 
+
+**Output / Decision 4:**
+The loading GIF that was made in sprint 1 was added to the website and functions as an indicator that something is being loaded. 
+
+
+***Conclusion***
+This sprint was focused on finalising all remaining goals for the website and polishing the looks and functionalities of them. 
+I finalised the themed videos, background and graphics needed to make interactive buttons and video player. 
+Edvinas made the image buttons and videos work and fit them onto the website. He also finished the last polishing for the website together with Desray.
+Desray also found and edited sound the sound effects to be played when clicking the Among Us video buttons. Edvinas implemented them into the website.
+Cristina did not have much input in this sprint, but has done well in previous tasks.
+
+
+
+
